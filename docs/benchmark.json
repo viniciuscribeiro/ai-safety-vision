@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic fixture + SQLite + TestClient; NOT model inference or network",
+  "python": "3.12.10",
+  "samples": 100,
+  "median_ms": 10.514600000533392,
+  "p95_ms": 11.743600000045262,
+  "events_per_second": 89.91308282156731
+}

@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:8106:8000"]
+    environment:
+      API_KEY: ${API_KEY:-}
+      DATABASE_PATH: /app/data/vision.db
+    volumes: ["vision-data:/app/data"]
+volumes:
+  vision-data:

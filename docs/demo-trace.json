@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Run the explicit synthetic scene",
+    "facts": {
+      "Mode": "synthetic fixture — NOT model inference",
+      "Boxes": 6,
+      "Explicit absence alerts": "no_helmet",
+      "Model": "fixture-v1"
+    }
+  },
+  {
+    "title": "Raise the confidence filter to 0.95",
+    "facts": {
+      "Mode": "synthetic fixture — NOT model inference",
+      "Remaining boxes": 2,
+      "Threshold": 0.95,
+      "Warning": "Fixture scores are NOT calibrated model confidences"
+    }
+  },
+  {
+    "title": "Validate matching with one known annotation",
+    "facts": {
+      "True positives": 1,
+      "False positives": 0,
+      "Precision / recall": "1.0 / 1.0",
+      "Scope": "submitted annotations only; not mAP or historical TCC metrics"
+    }
+  }
+]
