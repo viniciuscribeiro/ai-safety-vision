@@ -1,8 +1,12 @@
 {
   "Testes Python": "12 aprovados",
   "Dependências Python": "0 vulnerabilidades conhecidas na auditoria registrada",
-  "Navegador": "Fluxo local inspecionado; detalhes em coordinator-review.md",
+  "Navegador": "Fluxo local inspecionado; 2 E2E Chromium aprovados em CI (desktop e mobile); detalhes em e2e.md e coordinator-review.md",
   "Dados": "Sintéticos / autorizados; limitações no README",
   "Hospedagem": "Apresentação estática; aplicação completa local",
-  "Custos contratados": "R$ 0"
+  "Custos contratados": "R$ 0",
+  "E2E Chromium": "2 aprovados; frontend compilado e backend real local no runner",
+  "CI verificado": "https://github.com/viniciuscribeiro/ai-safety-vision/actions/runs/49058070059",
+  "Capturas reais": "docs/screenshots/desktop.png e docs/screenshots/mobile.png",
+  "Revisão visual": "Capturas originais do artefato browser-evidence inspecionadas; sem overflow horizontal do documento; tabelas roláveis no mobile"
 }
